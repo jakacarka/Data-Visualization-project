@@ -9,7 +9,7 @@
 
    
 ## Repository Contents
-* [`MDS620_Final_Project.ipynb`](./MDS620_Final_Project.ipynb) — Complete Jupyter Notebook containing EDA visualizations, preprocessing, regression and clustering models, and business recommendations.
+* [`MDS620%Final%Project.ipynb`](./MDS620%Final%Project.ipynb) — Complete Jupyter Notebook containing EDA visualizations, preprocessing, regression and clustering models, and business recommendations.
 * [`day.csv`](./day.csv) — Historical daily bike-sharing dataset.
 
 ## Key Findings & Recommendations
